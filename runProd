@@ -1,0 +1,8 @@
+#!/bin/bash
+
+docker run -it --rm \
+--name runprod \
+--network broker_network \
+-v "$PWD":/usr/src/app \
+-w /usr/src/app \
+node:21.6.1 bash
