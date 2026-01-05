@@ -1,0 +1,37 @@
+{
+    "name": "infrarabbitmq",
+    "version": "1.0.0",
+    "description": "Projet InfraRabbitMQ - configuration minimale pour un service utilisant RabbitMQ",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon --watch src --exec node src/index.js",
+        "test": "echo \"No tests specified\" && exit 0",
+        "lint": "eslint . --ext .js",
+        "producer": "ts-node producer.ts"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://example.com/your/repo.git"
+    },
+    "keywords": [
+        "rabbitmq",
+        "amqp",
+        "infra",
+        "microservice"
+    ],
+    "author": "Your Name <you@example.com>",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://example.com/your/repo/issues"
+    },
+    "homepage": "https://example.com/your/repo#readme",
+    "dependencies": {
+        "amqplib": "^0.10.3",
+        "dotenv": "^16.0.0"
+    },
+    "devDependencies": {
+        "nodemon": "^2.0.22",
+        "eslint": "^8.39.0"
+    }
+}
